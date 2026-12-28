@@ -7,9 +7,9 @@ vault. You do not need to download anything from here yourself.
 
 ## Files
 
-- `<exercise>-<male|female>-<dark|light>.webp`: 25 exercises, 100 files.
+- `<exercise>-<male|female>-<dark|light>.webp`: 29 exercises, 116 files.
 - `<exercise>-<male|female>-dark-large.webp`: a version 1.5 times larger for full
-  screen, for 16 of the exercises, 32 files.
+  screen, for 18 of the exercises, 36 files.
 
 Each file is one picture with 12 frames of the movement, 4 across and 3 down. The
 plugin knows the order and the timing, and it checks each file's size. So never
@@ -42,6 +42,10 @@ change a file here under the same version: publish changed clips as a new versio
 | `dips` | Tricep Dips (bench dips) | v2 |
 | `gobletsquat` | Goblet Squat | v2 |
 | `floorpress` | Dumbbell Floor Press | v2 |
+| `bbdeadlift` | Barbell Deadlift | v3 |
+| `bbbench` | Barbell Bench Press | v3 |
+| `bbsquat` | Barbell Squat | v3 |
+| `bbfloor` | Barbell Floor Press | v3 |
 
 Main muscles are bright green and helping muscles a darker green. The clips are a
 general guide to the movement, not coaching or medical advice.
