@@ -7,11 +7,12 @@ vault. You do not need to download anything from here yourself.
 
 ## Files
 
-- `<exercise>-<male|female>-<dark|light>.webp`: 29 exercises, 116 files.
+- `<exercise>-<male|female>-<dark|light>.webp`: 35 exercises, 140 files.
 - `<exercise>-<male|female>-dark-large.webp`: a version 1.5 times larger for full
-  screen, for 18 of the exercises, 36 files.
+  screen, for 24 of the exercises, 48 files.
 
-Each file is one picture with 12 frames of the movement, 4 across and 3 down. The
+Each file is one picture holding the frames of the movement, 4 across: 12 frames
+(3 down), or 24 frames (6 down) for the v4 clips. The
 plugin knows the order and the timing, and it checks each file's size. So never
 change a file here under the same version: publish changed clips as a new version.
 
@@ -46,6 +47,12 @@ change a file here under the same version: publish changed clips as a new versio
 | `bbbench` | Barbell Bench Press | v3 |
 | `bbsquat` | Barbell Squat | v3 |
 | `bbfloor` | Barbell Floor Press | v3 |
+| `pullup` | Pull-ups | v4 |
+| `pushup` | Push-ups | v4 |
+| `swing` | Kettlebell Swing | v4 |
+| `pushpress` | Kettlebell Push Press | v4 |
+| `cablerow` | Seated Cable Row | v4 |
+| `getup` | Turkish Get-Up | v4 |
 
 Main muscles are bright green and helping muscles a darker green. The clips are a
 general guide to the movement, not coaching or medical advice.
